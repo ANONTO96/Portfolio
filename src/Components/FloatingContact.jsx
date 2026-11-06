@@ -27,12 +27,12 @@ const portfolioAnswers = [
     {
         keywords: ["who", "about", "introduce", "background", "anonto"],
         answer:
-            "Hi! I'm Anonto (Tanjir-ul Islam), a Computer Science and Engineering student and aspiring software developer from Bangladesh. I enjoy building modern web applications and exploring AI-powered solutions.",
+            "Hi! I'm Tanjir-ul Islam(Anonto), a Computer Science and Engineering student and aspiring software developer from Bangladesh. I enjoy building modern web applications and exploring AI-powered solutions.",
     },
     {
         keywords: ["skill", "technology", "tech stack", "programming", "language"],
         answer:
-            "Anonto works with HTML, CSS, Tailwind CSS, JavaScript, React, Next.js, Firebase, Node.js, Express.js, MongoDB, and Mongoose. He also explores Python, data science, machine learning fundamentals, Git, and REST APIs.",
+            "Anonto works with HTML, CSS, Tailwind CSS, JavaScript, React, Next.js, MongoDB, Firebase, Node.js and Express.js. He also explores Python, data science, machine learning fundamentals, Git, and REST APIs.",
     },
     {
         keywords: ["project", "portfolio", "work", "built", "scholarx", "medicare", "swiftcart", "ticket"],
@@ -42,12 +42,12 @@ const portfolioAnswers = [
     {
         keywords: ["hire", "job", "work with", "recruit", "opportunity", "available"],
         answer:
-            "Interested in working with Anonto? You can reach him by email or WhatsApp to discuss job opportunities, internships, collaborations, or projects. Use the contact buttons here to get in touch.",
+            "Interested in working with Anonto?\n\nYou can reach him by email or WhatsApp to discuss job opportunities, internships, collaborations, or projects. Use the contact buttons here to get in touch.",
     },
     {
         keywords: ["award", "achievement", "hackathon", "programming hero", "rank"],
         answer:
-            "Anonto's achievements include securing 2nd place in TCPC Hackathon building an Educational Institution Management web application and ranking 363rd among approximately 4,000 participants in Programming Hero's SCIC program.",
+            "Anonto's achievements:\n\n• Secured 2nd place in TCPC Hackathon, building an Educational Institution Management web application.\n\n• Ranking 363rd among approximately 4,000 participants in Programming Hero's SCIC program at MERN stack web developer course.\n\n• Active participant in the university’s Programming club, contributing to annual Basic C Programming workshops as Event & Operations Coordinator throughout his academic journey.\n\n• Participated in Techathon Nationals & Rover Summit, hosted by IUT Robotics Society.\n\n• Participated in ICPC 2026.\n\n• Actively contributing to personal software development projects.",
     },
     {
         keywords: ["contact", "email", "phone", "whatsapp", "reach"],

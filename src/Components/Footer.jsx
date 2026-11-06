@@ -189,9 +189,14 @@ const Footer = () => {
               rel="noopener noreferrer"
               className="
                 font-medium
-                text-slate-300
+                bg-linear-to-r
+                  from-blue-400
+                  via-indigo-400
+                  to-violet-400
+                  bg-clip-text
+                  text-transparent
                 transition-colors duration-300
-                hover:text-indigo-400
+                hover:text-sky-500
               "
             >
               Tanjir-Ul Islam Anonto

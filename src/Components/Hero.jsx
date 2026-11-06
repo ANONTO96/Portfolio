@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import toast from "react-hot-toast";
 
-import image from "../assets/PXL_20250107_151727416~2.jpg";
+import image from "../assets/portfolio image.jfif";
 
 const Hero = () => {
   const [showDeveloper, setShowDeveloper] = useState(false);
@@ -166,9 +166,9 @@ const Hero = () => {
   {/* Code Icon — upper left */}
 <div
   className="
-    absolute left-[10%] top-[20%]
-    lg:left-[20%] lg:top-[15%]
-    xl:left-[12%] xl:top-[17%]
+    absolute left-[13%] top-[23%]
+    lg:left-[12%] lg:top-[17%]
+    xl:left-[8%] xl:top-[18%]
     flex
     h-14 w-14
     rotate-[-15deg]
@@ -192,8 +192,7 @@ const Hero = () => {
 <div
   className="
     absolute right-[7%] top-[45%]
-    lg:right-[5%] lg:top-[30%]
-    xl:right-[10%]
+    lg:right-[7%] lg:top-[30%]
     flex
     h-14 w-14
     rotate-15
@@ -216,10 +215,10 @@ const Hero = () => {
 {/* Globe Icon — lower left */}
 <div
   className="
-    absolute bottom-[30%] left-[15%]
+    absolute bottom-[32%] left-[20%]
     md:left-[25%]
-    lg:bottom-[10%] lg:left-[40%]
-    xl:left-[45%]
+    lg:bottom-[13%] lg:left-[46%]
+    xl:left-[%]
     flex
     h-14 w-14
     rotate-[-5deg]
@@ -269,7 +268,7 @@ const Hero = () => {
                 px-4 py-2
                 text-sm font-semibold
                 text-indigo-600
-                shadow-sm backdrop-blur-sm
+                shadow-sm hover:shadow-md hover:scale-102 backdrop-blur-sm
                 dark:border-indigo-500/20
                 dark:bg-slate-900/60
                 dark:text-indigo-300
@@ -424,16 +423,16 @@ const Hero = () => {
                     backdrop-blur-sm
                     transition-all duration-300
                     hover:-translate-y-1
-                    hover:border-blue-200
-                    hover:bg-blue-50
-                    hover:text-blue-600
+                    hover:border-indigo-200
+                    hover:bg-indigo-50
+                    hover:text-indigo-600
                     hover:shadow-md
                     dark:border-slate-800
                     dark:bg-slate-900/80
                     dark:text-slate-400
-                    dark:hover:border-blue-500/30
-                    dark:hover:bg-blue-500/10
-                    dark:hover:text-blue-300
+                    dark:hover:border-indigo-500/30
+                    dark:hover:bg-indigo-500/10
+                    dark:hover:text-indigo-300
                   "
                 >
                   <Linkedin size={21} />

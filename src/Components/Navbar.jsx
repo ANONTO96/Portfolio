@@ -24,7 +24,7 @@ const Navbar = () => {
 
   return (
     <nav
-  className="mx-2 mt-1 md:mx-4 lg:mx-6 xl:mx-16 rounded-2xl
+  className="mx-2 mt-1 md:mx-4 lg:mx-8 xl:mx-20 rounded-2xl
     fixed inset-x-0 top-0 z-50
     border-b border-slate-200/70
     bg-transparent
@@ -78,7 +78,7 @@ dark:text-white
           </a>
 
           {/* Desktop Menu */}
-          <div className="hidden items-center gap-1 md:flex">
+          <div className="hidden items-center gap-1 lg:flex">
             {navItems.map((item) => (
               <a
   key={item.name}
@@ -141,7 +141,7 @@ dark:text-white
           </div>
 
           {/* Mobile Controls */}
-          <div className="flex items-center gap-2 md:hidden">
+          <div className="flex items-center gap-2 lg:hidden">
             {/* Mobile Theme Toggle */}
             <button
               onClick={toggleTheme}
@@ -197,7 +197,7 @@ dark:text-white
           bg-white/95 backdrop-blur-xl
           transition-all duration-300
           dark:bg-[#0b1220]/95
-          md:hidden
+          lg:hidden
           ${
             isOpen
               ? "max-h-125 opacity-100 rounded-2xl"

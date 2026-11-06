@@ -100,7 +100,7 @@ const Education = () => {
                 px-4 py-2
                 text-sm font-semibold
                 text-indigo-600
-                shadow-sm backdrop-blur-sm
+                shadow-sm hover:shadow-md hover:scale-102 backdrop-blur-sm
                 dark:border-indigo-500/20
                 dark:bg-slate-900/60
                 dark:text-indigo-300
