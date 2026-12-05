@@ -1,3 +1,4 @@
+
 import {
   Code2,
   Brain,
@@ -10,6 +11,8 @@ import {
   Sparkles,
   CheckCircle2,
 } from "lucide-react";
+
+import ScrollReveal from "../Components/ScrollReveal";
 
 const Skills = () => {
   const skills = {
@@ -145,25 +148,28 @@ const Skills = () => {
         {/* =========================
             SECTION HEADER
         ========================== */}
-        <div className="mx-auto mb-16 max-w-3xl text-center">
-
+        <ScrollReveal
+          className="mx-auto mb-16 max-w-3xl text-center"
+          direction="up"
+          duration={800}
+        >
           <div
             className="
               mb-4 inline-flex items-center gap-2
-                rounded-full border
-                border-indigo-100
-                hover:border-indigo-200
-                transition-all duration-300
-                bg-white/80
-                px-4 py-2
-                text-sm font-semibold
-                text-indigo-600
-                shadow-sm hover:shadow-md hover:scale-102 backdrop-blur-sm
-                dark:border-indigo-500/20
-                dark:bg-slate-900/60
-                dark:text-indigo-300
-                dark:hover:border-indigo-500/30
-                dark:hover:bg-indigo-500/10
+              rounded-full border
+              border-indigo-100
+              hover:border-indigo-200
+              transition-all duration-300
+              bg-white/80
+              px-4 py-2
+              text-sm font-semibold
+              text-indigo-600
+              shadow-sm hover:shadow-md hover:scale-102 backdrop-blur-sm
+              dark:border-indigo-500/20
+              dark:bg-slate-900/60
+              dark:text-indigo-300
+              dark:hover:border-indigo-500/30
+              dark:hover:bg-indigo-500/10
             "
           >
             <Sparkles size={15} />
@@ -205,7 +211,7 @@ const Skills = () => {
             abilities that I use to build modern, responsive, and
             practical web applications.
           </p>
-        </div>
+        </ScrollReveal>
 
         {/* =====================================================
             TECHNICAL SKILLS
@@ -213,31 +219,33 @@ const Skills = () => {
         <div className="mb-16">
 
           {/* Section Heading */}
-          <div className="mb-8 flex items-center justify-center gap-3">
-            <div
-              className="
-                flex h-10 w-10
-                items-center justify-center
-                rounded-xl
-                bg-indigo-50
-                text-indigo-600
-                dark:bg-indigo-500/10
-                dark:text-indigo-400
-              "
-            >
-              <Code2 size={20} />
-            </div>
+          <ScrollReveal direction="left" duration={750}>
+            <div className="mb-8 flex items-center justify-center gap-3">
+              <div
+                className="
+                  flex h-10 w-10
+                  items-center justify-center
+                  rounded-xl
+                  bg-indigo-50
+                  text-indigo-600
+                  dark:bg-indigo-500/10
+                  dark:text-indigo-400
+                "
+              >
+                <Code2 size={20} />
+              </div>
 
-            <h3
-              className="
-                text-2xl font-bold
-                text-slate-900
-                dark:text-white
-              "
-            >
-              Technical Skills
-            </h3>
-          </div>
+              <h3
+                className="
+                  text-2xl font-bold
+                  text-slate-900
+                  dark:text-white
+                "
+              >
+                Technical Skills
+              </h3>
+            </div>
+          </ScrollReveal>
 
           {/* Technical Cards */}
           <div
@@ -251,164 +259,178 @@ const Skills = () => {
               const Icon = category.icon;
 
               return (
-                <article
+                <ScrollReveal
                   key={category.name}
-                  className="
-                    group relative
-                    flex h-full flex-col
-                    overflow-hidden
-                    rounded-3xl
-                    border border-slate-200
-                    bg-white/90
-                    p-6
-                    shadow-sm
-                    backdrop-blur-sm
-                    transition-all duration-500
-                    hover:-translate-y-2
-                    hover:shadow-2xl
-                    dark:border-slate-800
-                    dark:bg-slate-900/80
-                  "
+                  direction={index % 2 === 0 ? "card-left" : "card-right"}
+                  delay={index * 120}
+                  duration={850}
+                  className="h-full"
                 >
-                  {/* Gradient Accent */}
-                  <div
+                  <article
                     className="
-                      absolute left-0 top-0
-                      h-1 w-full
-                      bg-linear-to-r
-                      from-blue-500
-                      via-indigo-500
-                      to-violet-500
-                      opacity-60
-                      transition-opacity duration-300
-                      group-hover:opacity-100
-                    "
-                  />
-
-                  {/* Number */}
-                  <div
-                    className="
-                      absolute right-5 top-5
-                      text-xs font-bold
-                      tracking-widest
-                      text-indigo-400
-                      group-hover:text-indigo-500
-                      dark:text-slate-700
-                      dark:group-hover:text-indigo-400
-                      transition-all duration-300
+                      group relative
+                      flex h-full flex-col
+                      overflow-hidden
+                      rounded-3xl
+                      border border-slate-200
+                      bg-white/90
+                      p-6
+                      shadow-sm
+                      backdrop-blur-sm
+                      transition-all duration-500
+                      hover:-translate-y-2
+                      hover:shadow-2xl
+                      dark:border-slate-800
+                      dark:bg-slate-900/80
                     "
                   >
-                    {String(index + 1).padStart(2, "0")}
-                  </div>
-
-                  {/* Icon */}
-                  <div
-                    className="
-                      mb-5 flex h-12 w-12
-                      items-center justify-center
-                      rounded-2xl
-                      border border-indigo-100
-                      bg-indigo-50
-                      transition-all duration-300
-                      group-hover:-translate-y-1
-                      group-hover:shadow-lg
-                      group-hover:shadow-indigo-100
-                      dark:border-indigo-500/20
-                      dark:bg-indigo-500/10
-                      dark:group-hover:shadow-indigo-950/30
-                    "
-                  >
-                    <Icon
-                      size={22}
+                    {/* Gradient Accent */}
+                    <div
                       className="
-                        text-indigo-600
-                        dark:text-indigo-400
+                        absolute left-0 top-0
+                        h-1 w-full
+                        bg-linear-to-r
+                        from-blue-500
+                        via-indigo-500
+                        to-violet-500
+                        opacity-60
+                        transition-opacity duration-300
+                        group-hover:opacity-100
                       "
                     />
-                  </div>
 
-                  {/* Category */}
-                  <h4
-                    className="
-                      text-lg font-bold
-                      leading-snug
-                      text-slate-900
-                      dark:text-white
-                    "
-                  >
-                    {category.name}
-                  </h4>
+                    {/* Number */}
+                    <div
+                      className="
+                        absolute right-5 top-5
+                        text-xs font-bold
+                        tracking-widest
+                        text-indigo-400
+                        group-hover:text-indigo-500
+                        dark:text-slate-700
+                        dark:group-hover:text-indigo-400
+                        transition-all duration-300
+                      "
+                    >
+                      {String(index + 1).padStart(2, "0")}
+                    </div>
 
-                  {/* Description */}
-                  <p
-                    className="
-                      mt-3
-                      text-sm leading-6
-                      text-slate-600
-                      dark:text-slate-400
-                    "
-                  >
-                    {category.description}
-                  </p>
-
-                  {/* Skill Chips */}
-                  <div className="mt-5 grid grid-cols-1 gap-2">
-                    {category.skills.map((skill) => (
-                      <span
-                        key={skill}
+                    {/* Icon */}
+                    <div
+                      className="
+                        mb-5 flex h-12 w-12
+                        items-center justify-center
+                        rounded-2xl
+                        border border-indigo-100
+                        bg-indigo-50
+                        transition-all duration-300
+                        group-hover:-translate-y-1
+                        group-hover:shadow-lg
+                        group-hover:shadow-indigo-100
+                        dark:border-indigo-500/20
+                        dark:bg-indigo-500/10
+                        dark:group-hover:shadow-indigo-950/30
+                      "
+                    >
+                      <Icon
+                        size={22}
                         className="
-                          inline-flex items-center gap-1.5
-                          rounded-lg
-                          border border-slate-200
-                          bg-slate-50
-                          px-2.5 py-1.5
-                          text-xs font-medium
-                          text-slate-600
-                          transition-all duration-300
-                          hover:border-indigo-100
-                          hover:text-indigo-600
-                          dark:border-slate-800
-                          dark:bg-slate-800/70
-                          dark:text-slate-300
-                          dark:hover:border-indigo-500/20
-                          dark:hover:text-indigo-300
-                          hover:-translate-y-1
-                          hover:shadow-md
+                          text-indigo-600
+                          dark:text-indigo-400
                         "
-                      >
-                        <CheckCircle2
-                          size={12}
-                          className="
-                            text-indigo-400
-                            dark:text-indigo-500
-                          "
-                        />
+                      />
+                    </div>
 
-                        {skill}
-                      </span>
-                    ))}
-                  </div>
+                    {/* Category */}
+                    <h4
+                      className="
+                        text-lg font-bold
+                        leading-snug
+                        text-slate-900
+                        dark:text-white
+                      "
+                    >
+                      {category.name}
+                    </h4>
 
-                  {/* Bottom Detail */}
-                  <div
-                    className="
-                      mt-auto pt-6
-                      flex items-center gap-2
-                      text-xs font-bold
-                      uppercase
-                      tracking-[0.14em]
-                      text-indigo-500
-                      opacity-0
-                      transition-all duration-300
-                      group-hover:translate-x-1
-                      group-hover:opacity-100
-                      dark:text-indigo-400
-                    "
-                  >
-                    <Code2 size={13} />
-                    Core Expertise
-                  </div>
-                </article>
+                    {/* Description */}
+                    <p
+                      className="
+                        mt-3
+                        text-sm leading-6
+                        text-slate-600
+                        dark:text-slate-400
+                      "
+                    >
+                      {category.description}
+                    </p>
+
+                    {/* Skill Chips */}
+                    <div className="mt-5 grid grid-cols-1 gap-2">
+                      {category.skills.map((skill, skillIndex) => (
+                        <ScrollReveal
+                          key={skill}
+                          direction="up"
+                          delay={skillIndex * 45}
+                          duration={500}
+                        >
+                          <span
+                            className="
+                              inline-flex w-full items-center gap-1.5
+                              rounded-lg
+                              border border-slate-200
+                              bg-slate-50
+                              px-2.5 py-1.5
+                              text-xs font-medium
+                              text-slate-600
+                              transition-all duration-300
+                              hover:border-indigo-100
+                              hover:text-indigo-600
+                              dark:border-slate-800
+                              dark:bg-slate-800/70
+                              dark:text-slate-300
+                              dark:hover:border-indigo-500/20
+                              dark:hover:text-indigo-300
+                              hover:-translate-y-1
+                              hover:shadow-md
+                            "
+                          >
+                            <CheckCircle2
+                              size={12}
+                              className="
+                                shrink-0
+                                text-indigo-400
+                                dark:text-indigo-500
+                              "
+                            />
+
+                            {skill}
+                          </span>
+                        </ScrollReveal>
+                      ))}
+                    </div>
+
+                    {/* Bottom Detail */}
+                    <div
+                      className="
+                        mt-auto pt-6
+                        flex items-center gap-2
+                        text-xs font-bold
+                        uppercase
+                        tracking-[0.14em]
+                        text-indigo-500
+                        opacity-0
+                        transition-all duration-300
+                        group-hover:translate-x-1
+                        group-hover:opacity-100
+                        dark:text-indigo-400
+                      "
+                    >
+                      <Code2 size={13} />
+                      Core Expertise
+                    </div>
+                  </article>
+                </ScrollReveal>
               );
             })}
           </div>
@@ -420,31 +442,33 @@ const Skills = () => {
         <div>
 
           {/* Section Heading */}
-          <div className="mb-8 flex items-center justify-center gap-3">
-            <div
-              className="
-                flex h-10 w-10
-                items-center justify-center
-                rounded-xl
-                bg-blue-50
-                text-blue-600
-                dark:bg-blue-500/10
-                dark:text-blue-400
-              "
-            >
-              <Brain size={20} />
-            </div>
+          <ScrollReveal direction="right" duration={750}>
+            <div className="mb-8 flex items-center justify-center gap-3">
+              <div
+                className="
+                  flex h-10 w-10
+                  items-center justify-center
+                  rounded-xl
+                  bg-blue-50
+                  text-blue-600
+                  dark:bg-blue-500/10
+                  dark:text-blue-400
+                "
+              >
+                <Brain size={20} />
+              </div>
 
-            <h3
-              className="
-                text-2xl font-bold
-                text-slate-900
-                dark:text-white
-              "
-            >
-              Soft Skills
-            </h3>
-          </div>
+              <h3
+                className="
+                  text-2xl font-bold
+                  text-slate-900
+                  dark:text-white
+                "
+              >
+                Soft Skills
+              </h3>
+            </div>
+          </ScrollReveal>
 
           {/* Soft Skill Cards */}
           <div
@@ -458,113 +482,121 @@ const Skills = () => {
               const Icon = skill.icon;
 
               return (
-                <article
+                <ScrollReveal
                   key={skill.name}
-                  className="
-                    group relative
-                    overflow-hidden
-                    rounded-3xl
-                    border border-slate-200
-                    bg-white/90
-                    p-6
-                    shadow-sm
-                    backdrop-blur-sm
-                    transition-all duration-500
-                    hover:-translate-y-2
-                    hover:shadow-2xl
-                    dark:border-slate-800
-                    dark:bg-slate-900/80
-                  "
+                  direction="scale"
+                  delay={index * 130}
+                  duration={800}
+                  className="h-full"
                 >
-                  {/* Number */}
-                  <div
+                  <article
                     className="
-                      absolute right-5 top-5
-                      text-xs font-bold
-                      tracking-widest
-                      text-blue-300
-                      dark:text-slate-700
-                      group-hover:text-blue-500
-                      dark:group-hover:text-blue-400
-                      transition-all duration-300
+                      group relative
+                      h-full
+                      overflow-hidden
+                      rounded-3xl
+                      border border-slate-200
+                      bg-white/90
+                      p-6
+                      shadow-sm
+                      backdrop-blur-sm
+                      transition-all duration-500
+                      hover:-translate-y-2
+                      hover:shadow-2xl
+                      dark:border-slate-800
+                      dark:bg-slate-900/80
                     "
                   >
-                    {String(index + 1).padStart(2, "0")}
-                  </div>
-
-                  {/* Icon */}
-                  <div
-                    className="
-                      mb-5 flex h-12 w-12
-                      items-center justify-center
-                      rounded-2xl
-                      border border-blue-100
-                      bg-blue-50
-                      transition-all duration-300
-                      group-hover:-translate-y-1
-                      group-hover:shadow-lg
-                      group-hover:shadow-blue-100
-                      dark:border-blue-500/20
-                      dark:bg-blue-500/10
-                      dark:group-hover:shadow-blue-950/30
-                    "
-                  >
-                    <Icon
-                      size={22}
+                    {/* Number */}
+                    <div
                       className="
-                        text-blue-600
+                        absolute right-5 top-5
+                        text-xs font-bold
+                        tracking-widest
+                        text-blue-300
+                        dark:text-slate-700
+                        group-hover:text-blue-500
+                        dark:group-hover:text-blue-400
+                        transition-all duration-300
+                      "
+                    >
+                      {String(index + 1).padStart(2, "0")}
+                    </div>
+
+                    {/* Icon */}
+                    <div
+                      className="
+                        mb-5 flex h-12 w-12
+                        items-center justify-center
+                        rounded-2xl
+                        border border-blue-100
+                        bg-blue-50
+                        transition-all duration-300
+                        group-hover:-translate-y-1
+                        group-hover:shadow-lg
+                        group-hover:shadow-blue-100
+                        dark:border-blue-500/20
+                        dark:bg-blue-500/10
+                        dark:group-hover:shadow-blue-950/30
+                      "
+                    >
+                      <Icon
+                        size={22}
+                        className="
+                          text-blue-600
+                          dark:text-blue-400
+                        "
+                      />
+                    </div>
+
+                    {/* Title */}
+                    <h4
+                      className="
+                        text-lg font-bold
+                        text-slate-900
+                        dark:text-white
+                      "
+                    >
+                      {skill.name}
+                    </h4>
+
+                    {/* Description */}
+                    <p
+                      className="
+                        mt-3
+                        text-sm leading-6
+                        text-slate-600
+                        dark:text-slate-400
+                      "
+                    >
+                      {skill.description}
+                    </p>
+
+                    {/* Bottom Detail */}
+                    <div
+                      className="
+                        mt-6
+                        flex items-center gap-2
+                        border-t
+                        border-slate-100
+                        pt-4
+                        text-xs font-bold
+                        uppercase
+                        tracking-[0.14em]
+                        text-blue-500
+                        opacity-0
+                        transition-all duration-300
+                        group-hover:translate-x-1
+                        group-hover:opacity-100
+                        dark:border-slate-800
                         dark:text-blue-400
                       "
-                    />
-                  </div>
-
-                  {/* Title */}
-                  <h4
-                    className="
-                      text-lg font-bold
-                      text-slate-900
-                      dark:text-white
-                    "
-                  >
-                    {skill.name}
-                  </h4>
-
-                  {/* Description */}
-                  <p
-                    className="
-                      mt-3
-                      text-sm leading-6
-                      text-slate-600
-                      dark:text-slate-400
-                    "
-                  >
-                    {skill.description}
-                  </p>
-
-                  {/* Bottom Detail */}
-                  <div
-                    className="
-                      mt-6
-                      flex items-center gap-2
-                      border-t
-                      border-slate-100
-                      pt-4
-                      text-xs font-bold
-                      uppercase
-                      tracking-[0.14em]
-                      text-blue-500
-                      opacity-0
-                      transition-all duration-300
-                      group-hover:translate-x-1
-                      group-hover:opacity-100
-                      dark:border-slate-800
-                      dark:text-blue-400
-                    "
-                  >
-                    <Target size={13} />
-                    Professional Strength
-                  </div>
-                </article>
+                    >
+                      <Target size={13} />
+                      Professional Strength
+                    </div>
+                  </article>
+                </ScrollReveal>
               );
             })}
           </div>

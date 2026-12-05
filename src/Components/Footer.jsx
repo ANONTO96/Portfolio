@@ -35,38 +35,21 @@ const Footer = () => {
     <footer
       className="
         relative overflow-hidden
-        border-t border-slate-800
         bg-[#0b1220]
         text-white
       "
     >
       {/* Background decoration */}
-      <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div
-          className="
-            absolute -left-32 -top-32
-            h-72 w-72 rounded-full
-            bg-indigo-500/10 blur-3xl
-          "
-        />
-
-        <div
-          className="
-            absolute -right-32 bottom-0
-            h-80 w-80 rounded-full
-            bg-blue-500/10 blur-3xl
-          "
-        />
-
-        <div
-          className="
-            absolute left-1/2 top-1/2
-            h-56 w-56 -translate-x-1/2 -translate-y-1/2
-            rounded-full
-            bg-violet-500/5 blur-3xl
-          "
-        />
-      </div>
+<div className="pointer-events-none absolute inset-0 overflow-hidden">
+  {/* Left glow */}
+  <div
+    className="
+      absolute -left-32 top-40
+      h-96 w-96 rounded-full
+      bg-indigo-500/10 blur-3xl
+    "
+  />
+</div>
 
       <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         {/* Main Footer */}

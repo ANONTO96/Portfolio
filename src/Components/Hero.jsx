@@ -179,7 +179,7 @@ const Hero = () => {
     text-indigo-500/45
     shadow-lg shadow-indigo-500/5
     backdrop-blur-sm
-    animate-[heroFloat_6s_ease-in-out_infinite]
+    animate-[heroFloat_3.5s_ease-in-out_infinite]
     dark:border-indigo-400/15
     dark:bg-indigo-400/5
     dark:text-indigo-300/40
@@ -203,7 +203,7 @@ const Hero = () => {
     text-blue-500/45
     shadow-lg shadow-blue-500/5
     backdrop-blur-sm
-    animate-[heroFloat_7s_ease-in-out_infinite]
+    animate-[heroFloat_3.2s_ease-in-out_infinite]
     dark:border-blue-400/15
     dark:bg-blue-400/5
     dark:text-blue-300/40
@@ -229,7 +229,7 @@ const Hero = () => {
     text-violet-500/45
     shadow-lg shadow-violet-500/5
     backdrop-blur-sm
-    animate-[heroFloat_5.5s_ease-in-out_infinite]
+    animate-[heroFloat_2.9s_ease-in-out_infinite]
     dark:border-violet-400/15
     dark:bg-violet-400/5
     dark:text-violet-300/40
@@ -501,7 +501,7 @@ const Hero = () => {
 
           {/* Right Image */}
 <div className="flex justify-center lg:justify-end">
-  <div className="relative w-64 sm:w-72">
+  <div className="relative w-64 sm:w-72 xl:w-96">
     {/* Glow behind image */}
     <div
       className="
@@ -511,6 +511,7 @@ const Hero = () => {
         bg-indigo-400/20
         blur-3xl
         sm:h-72 sm:w-72
+        xl:h-96 xl:w-96
         dark:bg-indigo-500/10
       "
     />
@@ -523,6 +524,7 @@ const Hero = () => {
         rounded-full
         border border-indigo-200/70
         sm:h-72 sm:w-72
+        xl:h-96 xl:w-96
         dark:border-indigo-500/20
       "
     />
@@ -531,6 +533,7 @@ const Hero = () => {
     <div
       className="
         relative flex h-64 w-64
+        xl:h-96 xl:w-96
         items-center justify-center
         rounded-full
         border-8 border-white/90
